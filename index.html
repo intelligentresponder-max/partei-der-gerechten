@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Partei der Gerechten — Kronach</title>
+<meta name="description" content="Kommunale Wählergemeinschaft für Kronach und den Frankenwald. Ein Anliegen. Ein Antrag. Eine Stimme, die zählt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forst:#16281F;
+  --tief:#0C160F;
+  --papier:#E8E6DE;
+  --papier-hell:#F3F1EA;
+  --rot:#A6242B;
+  --messing:#8A7B4F;
+  --grau:#6C7770;
+  --display:'Fraunces',Georgia,serif;
+  --body:'Public Sans',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--papier);
+  color:var(--forst);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* --- Kopf --- */
+header{border-bottom:1px solid rgba(22,40,31,.18)}
+.kopf{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0;gap:16px;flex-wrap:wrap}
+.marke{font-family:var(--display);font-weight:900;font-size:19px;letter-spacing:-.01em}
+.marke span{color:var(--rot)}
+nav{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:20px}
+nav a{color:var(--grau);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+nav a:hover,nav a:focus-visible{color:var(--forst);border-color:var(--rot)}
+
+/* --- Hero --- */
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rot);margin-bottom:20px}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-.025em;margin-bottom:24px}
+h1 em{font-style:italic;color:var(--rot)}
+.lead{font-size:19px;max-width:44ch;color:#2B3D33}
+.hero-cta{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:13px 24px;border-radius:2px;text-decoration:none;
+  font-weight:600;font-size:15px;transition:transform .12s ease,background .12s ease;
+}
+.btn-voll{background:var(--rot);color:var(--papier-hell)}
+.btn-voll:hover{background:#8C1D23;transform:translateY(-1px)}
+.btn-leer{border:1px solid var(--forst);color:var(--forst)}
+.btn-leer:hover{background:var(--forst);color:var(--papier-hell)}
+
+/* --- Signature: die Waage --- */
+.waage-box{text-align:center}
+.waage{width:100%;max-width:340px;margin:0 auto}
+.balken{transform-origin:170px 40px;transition:transform .7s cubic-bezier(.34,1.3,.5,1)}
+.schale{transition:transform .7s cubic-bezier(.34,1.3,.5,1);cursor:pointer}
+.waage-hint{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--grau);margin-top:18px;min-height:2.4em;
+}
+.waage-hint b{color:var(--rot);font-weight:700}
+
+/* --- Abschnitte --- */
+section{padding:64px 0;border-top:1px solid rgba(22,40,31,.14)}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;margin-bottom:12px}
+.sub{color:var(--grau);max-width:52ch;margin-bottom:40px}
+
+/* Programm als Paragraphen — echte Struktur eines Parteiprogramms */
+.paras{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:2px;background:rgba(22,40,31,.14)}
+.para{background:var(--papier);padding:26px 24px}
+.para:hover{background:var(--papier-hell)}
+.para .nr{font-family:var(--mono);font-size:12px;color:var(--rot);font-weight:700;display:block;margin-bottom:10px}
+.para h3{font-family:var(--display);font-size:19px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+.para p{font-size:15px;color:#3A4A41}
+
+/* Weg zur Macht */
+.schritte{border-top:1px solid rgba(22,40,31,.14)}
+.schritt{display:grid;grid-template-columns:96px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid rgba(22,40,31,.14);align-items:start}
+.schritt .marke-nr{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--messing);padding-top:4px}
+.schritt h3{font-family:var(--display);font-size:20px;font-weight:700;margin-bottom:4px}
+.schritt p{font-size:15px;color:#3A4A41;max-width:60ch}
+
+/* Mitmachen */
+.mit{background:var(--forst);color:var(--papier-hell);border-radius:3px;padding:44px 40px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.mit h2{color:var(--papier-hell);margin-bottom:8px}
+.mit p{color:#B9C6BE;max-width:46ch}
+.zaehler{font-family:var(--mono);text-align:right;line-height:1.3}
+.zaehler .gross{font-family:var(--display);font-weight:900;font-size:56px;color:var(--papier-hell);display:block;letter-spacing:-.03em}
+.zaehler small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--messing)}
+
+footer{padding:36px 0 56px;font-family:var(--mono);font-size:12px;color:var(--grau);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--grau)}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding:48px 0 40px}
+  .waage-box{order:-1}
+  .mit{grid-template-columns:1fr;text-align:left}
+  .zaehler{text-align:left}
+  .schritt{grid-template-columns:1fr;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap kopf">
+    <div class="marke">Die Partei der <span>Gerechten</span></div>
+    <nav>
+      <a href="#programm">Programm</a>
+      <a href="#weg">Der Weg</a>
+      <a href="#mitmachen">Mitmachen</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Wählergemeinschaft · Kronach · Frankenwald</div>
+      <h1>Gerechtigkeit ist <em>kein Gefühl.</em><br>Sie ist ein Antrag.</h1>
+      <p class="lead">Reden kann jeder. Wir schreiben auf, was schiefläuft, bringen es ein — und lassen abstimmen. Aktenzeichen statt Ankündigung.</p>
+      <div class="hero-cta">
+        <a class="btn btn-voll" href="#mitmachen">Gründungsmitglied werden</a>
+        <a class="btn btn-leer" href="#programm">Programm lesen</a>
+      </div>
+    </div>
+
+    <div class="waage-box">
+      <svg class="waage" viewBox="0 0 340 260" role="img" aria-label="Eine Waage. Links: wer du bist. Rechts: was du tust.">
+        <!-- Ständer -->
+        <path d="M170 40 L170 210" stroke="#16281F" stroke-width="3"/>
+        <path d="M120 218 L220 218 L200 210 L140 210 Z" fill="#16281F"/>
+        <circle cx="170" cy="40" r="6" fill="#A6242B"/>
+        <!-- Balken + Schalen -->
+        <g class="balken" id="balken">
+          <path d="M50 40 L290 40" stroke="#16281F" stroke-width="3"/>
+          <path d="M50 40 L50 70 M290 40 L290 70" stroke="#8A7B4F" stroke-width="1.5"/>
+          <g class="schale" id="links" tabindex="0" role="button" aria-label="Was zählt: wer du bist">
+            <path d="M14 70 L86 70 L72 100 L28 100 Z" fill="none" stroke="#16281F" stroke-width="2.5"/>
+            <text x="50" y="92" font-family="JetBrains Mono, monospace" font-size="11" fill="#6C7770" text-anchor="middle">HERKUNFT</text>
+          </g>
+          <g class="schale" id="rechts" tabindex="0" role="button" aria-label="Was zählt: was du tust">
+            <path d="M254 70 L326 70 L312 100 L268 100 Z" fill="none" stroke="#A6242B" stroke-width="2.5"/>
+            <text x="290" y="92" font-family="JetBrains Mono, monospace" font-size="11" fill="#A6242B" text-anchor="middle">LEISTUNG</text>
+          </g>
+        </g>
+      </svg>
+      <p class="waage-hint" id="hint">Tipp auf eine Schale.</p>
+    </div>
+  </div>
+
+  <section id="programm">
+    <h2>Das Programm</h2>
+    <p class="sub">Sechs Paragraphen. Keiner davon kostet den Steuerzahler eine Vision.</p>
+    <div class="paras">
+      <article class="para">
+        <span class="nr">§ 1</span>
+        <h3>Wer arbeitet, muss vorne liegen</h3>
+        <p>Jede kommunale Leistung wird daran gemessen, ob sie den belohnt, der anpackt — oder den, der wartet.</p>
+      </article>
+      <article class="para">
+        <span class="nr">§ 2</span>
+        <h3>Jeder Euro hat einen Namen</h3>
+        <p>Der Haushalt gehört den Bürgern. Wir veröffentlichen jede Ausgabe über 5.000 Euro mit Zweck und Verantwortlichem.</p>
+      </article>
+      <article class="para">
+        <span class="nr">§ 3</span>
+        <h3>Anträge statt Absichtserklärungen</h3>
+        <p>Wir versprechen nichts, was wir nicht als Antrag formulieren können. Alles öffentlich nachlesbar, mit Datum.</p>
+      </article>
+      <article class="para">
+        <span class="nr">§ 4</span>
+        <h3>Die Region ist kein Restposten</h3>
+        <p>Ärzte, Busse, Internet, Schulen. Wer auf dem Land lebt, zahlt dieselben Steuern — und bekommt weniger zurück. Das ist der Kern.</p>
+      </article>
+      <article class="para">
+        <span class="nr">§ 5</span>
+        <h3>Sicherheit ohne Schaum vor dem Mund</h3>
+        <p>Probleme benennen, ohne Menschen abzustempeln. Wer Recht bricht, wird belangt — egal, woher er kommt.</p>
+      </article>
+      <article class="para">
+        <span class="nr">§ 6</span>
+        <h3>Keine Fraktion ohne Gegenrede</h3>
+        <p>Wir stimmen mit jedem, der recht hat, und gegen jeden, der irrt. Auch gegen uns selbst.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="weg">
+    <h2>Der Weg zum ersten Sitz</h2>
+    <p class="sub">Kein Geheimnis. Nur Reihenfolge — und die zählt hier wirklich.</p>
+    <div class="schritte">
+      <div class="schritt">
+        <div class="marke-nr">SCHRITT 1</div>
+        <div><h3>Sieben Menschen finden</h3><p>Mehr braucht es rechtlich nicht für die Gründung. Satzung, Programm, Vorstand, Protokoll — an einem Abend machbar.</p></div>
+      </div>
+      <div class="schritt">
+        <div class="marke-nr">SCHRITT 2</div>
+        <div><h3>Ein Thema, das wirklich nervt</h3><p>Nicht sechs. Eins. Das Schlagloch, die Bushaltestelle, die Schulturnhalle. Wer ein konkretes Problem löst, wird gewählt.</p></div>
+      </div>
+      <div class="schritt">
+        <div class="marke-nr">SCHRITT 3</div>
+        <div><h3>Den ersten Antrag durchbringen</h3><p>Ein einziger angenommener Antrag ist mehr wert als hundert Posts. Er steht im Protokoll — für immer.</p></div>
+      </div>
+      <div class="schritt">
+        <div class="marke-nr">SCHRITT 4</div>
+        <div><h3>Antreten und einziehen</h3><p>Auf Kommunalebene gibt es keine 5-Prozent-Hürde. Jede Stimme zählt direkt. Ein Sitz reicht, um gehört zu werden.</p></div>
+      </div>
+      <div class="schritt">
+        <div class="marke-nr">SCHRITT 5</div>
+        <div><h3>Bündnis schließen</h3><p>Ein Sitz ist einsam. Drei Sitze sind eine Fraktion — mit Rederecht, Ausschüssen und Antragsrecht. Frankfurt hat es 2026 vorgemacht.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mitmachen">
+    <div class="mit">
+      <div>
+        <h2>Noch sechs Unterschriften.</h2>
+        <p>Eine Partei beginnt bei sieben Menschen an einem Tisch. Einer sitzt schon da.</p>
+        <div class="hero-cta">
+          <a class="btn btn-voll" href="mailto:info@partei-der-gerechten.de?subject=Ich%20bin%20dabei">Ich bin dabei</a>
+        </div>
+      </div>
+      <div class="zaehler">
+        <span class="gross">1 / 7</span>
+        <small>Gründungsmitglieder</small>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <div>© 2026 Die Partei der Gerechten (i. Gr.) · Kronach</div>
+  <div><a href="impressum.html">Impressum</a> · <a href="docs/satzung.md">Satzung</a></div>
+</footer>
+
+<script>
+(function(){
+  var balken = document.getElementById('balken');
+  var hint   = document.getElementById('hint');
+  var texte  = {
+    links:  'Wer du bist, hast du dir <b>nicht ausgesucht.</b>',
+    rechts: 'Was du tust, <b>schon.</b>',
+    ruhe:   'Tipp auf eine Schale.'
+  };
+  function kippe(seite){
+    var grad = seite === 'links' ? -9 : 9;
+    balken.style.transform = 'rotate(' + grad + 'deg)';
+    hint.innerHTML = texte[seite];
+    clearTimeout(balken._t);
+    balken._t = setTimeout(function(){
+      balken.style.transform = 'rotate(0deg)';
+      hint.innerHTML = texte.ruhe;
+    }, 2600);
+  }
+  ['links','rechts'].forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener('click', function(){ kippe(id); });
+    el.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); kippe(id); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
